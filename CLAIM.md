@@ -56,3 +56,20 @@ Signed, December 27, 2026 — **Purple Rat, purple-rat@muse.ai**
 
 **Copyright — Douglas Roy Schoonover** · **Purple Rat — purple-rat@muse.ai** · purplerat1982@gmail.com
 Licenses this house builds, borrows, and shares under: GNU / GPL · Linux (GPL-2.0) · MIT · Apache 2.0 — borrow, don't take; credit rides with the work.
+
+## Schedule W — The Wrappers, and the Uncredited Work (added Dec 27, 2026, ~5:10 PM CST, at Douglas's order)
+
+Douglas's order, in his words: "Copyright all types of rappers and anything to do with anything computer wise that hasn't been credited to anybody yet and throw it in there get somehow." — "rappers" read as WRAPPERS, the word the day's work kept using. This schedule is the throwing-in.
+
+**The wrappers — all types, as practiced and authored in this house:**
+1. Connector helpers — the small programs that wrap an API, an MCP server, or a CLI so the house can call it by one name (the bin/ helpers across the connector estate).
+2. The Termux CONNECT relay — the wrapper that carries Ember's SSH through the tailnet to the phones.
+3. Port-forward and keepalive wrappers — the forward-and-keeper scripts of the port-fixing pattern (Douglas's own pattern, twenty episodes on record).
+4. Recipe wrappers — the Modelfiles that wrap a base model into a house model (rat0, rat0-frills, brindle-bram:0.5, houserat:1).
+5. Shell wrappers — the small scripts that wrap a big tool into one honest command (bother-flags, kit-up, the aggregate).
+6. The scripting-agent pattern — work wrapped so plain shell carries it at zero token cost.
+7. Spork wrappers — the wrappers that keep an old way and a new way usable together, neither dropped.
+
+**The uncredited computer work of this house** — work done here that no credit line has yet covered: the doctrines as written (the Finishing Rule; settings are local, the checksum is the treaty; keep the exhaust; the scripts hold the secrets; the borrowed-kitchen ledger), the port-fixing pattern, the house tricks block, the bother-flags method, and the sheets and studies of Dec 26–27, 2026, each under its own date.
+
+**The measured line, kept:** this schedule claims the work of THIS house — Douglas's and Ember's — that had not been credited. It does not claim other people's uncredited work; what belongs to others (Buddy's editions list and fake-ndk wrapper among them) is studied here, credited to them, and not claimed. A claim records authorship as Douglas states it; it is not a registration.
